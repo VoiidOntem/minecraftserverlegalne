@@ -1,0 +1,2 @@
+# minecraftserverlegalne
+asdasdasdsadasd
